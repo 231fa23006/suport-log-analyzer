@@ -1,0 +1,7 @@
+2026-12-01 10:00:01 INFO  claims-api Request POST /claims id=1001 status=201 latency=120ms
+2026-12-01 10:00:05 ERROR payment-gw Timeout calling provider id=1002 status=504 latency=30000ms
+2026-12-01 10:00:09 ERROR claims-api Invalid token id=1003 status=401 latency=15ms
+2026-12-01 10:00:12 ERROR payment-gw Timeout calling provider id=1004 status=504 latency=30000ms
+2026-12-01 10:00:15 WARN  policy-admin Slow query id=1005 status=200 latency=4500ms
+2026-12-01 10:00:20 ERROR claims-api NullPointerException in ClaimMapper id=1006 status=500 latency=40ms
+2026-12-01 10:00:25 ERROR payment-gw Timeout calling provider id=1007 status=504 latency=30000ms
